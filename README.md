@@ -2,6 +2,9 @@
 
 Este é um projeto desenvolvido para a disciplina de **Computação Gráfica (2026.1)**. O objetivo é implementar um jogo 2D simples utilizando **C++**, **OpenGL** e **FreeGLUT**, focando em conceitos de transformações geométricas, animação, detecção de colisões AABB e interatividade.
 
+## Discentes
+José Victor Cruz Rebouças e Luiz Carlos Gonçalves Lima dos Santos
+
 ## 📖 Sobre o Jogo
 
 Inspirado no clássico personagem Zé Colmeia, o jogador controla o urso na parte inferior da tela e deve capturar os potes de mel que caem do topo da floresta.
